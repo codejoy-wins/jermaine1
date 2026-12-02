@@ -1,60 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jermaine Watts | Sober Companion</title>
-    <link rel="stylesheet" href="static/css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193f37">
+  <meta name="description" content="Meet Jermaine Watts, a sober companion with experience supporting adults, teens and families in recovery. Read his story and get in touch.">
+  <title>Jermaine Watts | Sober Companion</title>
+  <link rel="icon" type="image/png" href="static/img/mj2.png">
+  <link rel="stylesheet" href="static/css/style.css">
+  <style>
+    .channel {
+      border-top: 1px solid var(--line);
+      background: #efeadd;
+    }
+    .channel-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      align-items: center;
+      gap: 6%;
+      padding-block: clamp(40px, 6vw, 80px);
+    }
+    .channel h2 { font-size: clamp(38px, 4vw, 62px); }
+    .channel .storylink { display: inline-block; margin-top: 1rem; }
+    .channel iframe {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      border-radius: 8px;
+      background: #152d27;
+    }
+    .channel figcaption { margin-top: .5rem; text-align: right; font-size: .85rem; }
+    @media (max-width: 760px) {
+      .channel-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    }
+  </style>
 </head>
 <body>
-    <div class="header">
-        <h1>I'm Jermaine Watts</h1>
-        <h2>Sober Companion</h2>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar wrap">
+      <a class="brand" href="#main"><span class="seal" aria-hidden="true">JW</span> Jermaine Watts</a>
+      <nav aria-label="Main navigation">
+        <a href="#videos">YouTube</a>
+        <a href="#story">My story</a>
+        <a href="#approach">My approach</a>
+        <a class="navcontact" href="#contact">Get in touch ↗</a>
+      </nav>
     </div>
-    <div class="pix">
-        <img class="pic" src="static/img/rainbowjermaine.jpg" alt="Jermainebow">
-        <img class="picsmall" src="static/img/jermaine.jpg" alt="closeup">
-        <img class="picsmall" src="static/img/change.jpg" alt="closeup">
-        <img class="picsmall" src="static/img/change2.jpg" alt="closeup2">
-    </div>
-        <div class="little">
-            818 270 0489 &nbsp;
-        </div>
-        <div class="little">
-            mrjermainewatts.jw@gmail.com
-        </div>
+  </header>
 
-    
-    <div class="complement">
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <p class="kicker"><i></i>Sober companion</p>
+        <h1 id="headline">Jermaine<br><em>Watts.</em></h1>
+        <p class="quote">“My goal is to lead by example and show others that recovery is possible.”</p>
+        <div class="actions">
+          <a class="btn" href="#videos">Watch my videos <span aria-hidden="true">↓</span></a>
+          <a class="storylink" href="#story">Read my story ↓</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <!-- <img src="static/img/rainbowjermaine.jpg" width="1080" height="1339" alt="Jermaine standing in front of a rainbow-colored wall" fetchpriority="high"> -->
+        <img src="static/img/newchain.png" width="1080" height="1339" alt="Jermaine standing in front of a rainbow-colored wall" fetchpriority="high">
+        <figcaption>Jermaine Watts</figcaption>
+      </figure>
+    </section>
 
+    <section id="videos" class="channel" aria-labelledby="channel-title">
+      <div class="wrap channel-grid">
+        <div>
+          <p class="kicker"><i></i>On YouTube</p>
+          <h2 id="channel-title">Institute of Transformation</h2>
+          <p>Explore Jermaine’s teachings on spirituality and personal growth.</p>
+          <a class="storylink" href="https://www.youtube.com/@Instituteoftransformation">Visit the YouTube channel ↗</a>
+        </div>
+        <figure>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/BbSwxsJaYks?si=KNzzEhSdHGCaULNB"
+            title="Featured teaching from Jermaine’s Institute of Transformation" loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption><a href="https://www.youtube.com/watch?v=BbSwxsJaYks">Watch on YouTube ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="story" class="story">
+      <div class="wrap storygrid">
+        <div class="snapshot">
+          <!-- <img src="static/img/jermaine.jpg" width="1080" height="1293" alt="Jermaine smiling in the car" loading="lazy"> -->
+          <img src="static/img/newhair.jpg" width="1080" height="1293" alt="Jermaine smiling in the car" loading="lazy">
+        </div>
+        <div>
+          <p class="kicker"><i></i>My story</p>
+          <h2>I’ve been there.</h2>
+          <p>I know firsthand how addiction, family dysfunction and mental illness can shape a life. In my own recovery, I found the 12 steps, explored other recovery programs and developed a deep love for philosophy and personal growth.</p>
+          <p>I spent years working with adults in residential treatment centers and intensive outpatient programs. Working with teens and families became the next chapter for me.</p>
+          <blockquote>“It’s been my pleasure to help others find a deeper understanding of who they truly are.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach" class="wrap approach">
+      <div class="sectionhead">
+        <p class="kicker"><i></i>My approach</p>
+        <h2>Walking alongside you.</h2>
+      </div>
+      <div class="columns">
+        <article>
+          <h3>Recovery in daily life</h3>
+          <p>As a sober companion, I draw on my own sobriety and on what I’ve learned from the 12 steps and other approaches to recovery.</p>
+        </article>
+        <article>
+          <h3>Mind, body and spirit</h3>
+          <p>Spirituality, physical fitness and personal development all have a place in my life. I bring that whole-person perspective to my work.</p>
+        </article>
+        <article>
+          <h3>Room for growth</h3>
+          <p>I see myself as a guide. My purpose is to help people reconnect with themselves and discover what gives their own life meaning.</p>
+        </article>
+      </div>
+      <details>
+        <summary>Photos from my journey</summary>
+        <div class="gallery">
+          <!-- <img src="static/img/newchain.png" alt="Jermaine with his chain" loading="lazy"> -->
+           <img src="static/img/change.jpg" alt="Two portraits of Jermaine at different points in his life" loading="lazy">
+           <img src="static/img/rainbowjermaine.jpg" alt="Jermaine seated indoors and standing in front of a mural" loading="lazy">
+          <img src="static/img/newfriend.jpg" alt="Jermaine with a friend" loading="lazy">
+          <img src="static/img/newfriends.jpg" alt="Jermaine with friends" loading="lazy">
+          <img src="static/img/newhair.jpg" alt="Jermaine’s new hairstyle" loading="lazy">
+          <img src="static/img/newmeeting.jpg" alt="A meeting from Jermaine’s photo collection" loading="lazy">
+          <img src="static/img/newparty.jpg" alt="A party from Jermaine’s photo collection" loading="lazy">
+          
+          <img src="static/img/change2.jpg" alt="Jermaine seated indoors and standing in front of a mural" loading="lazy">
+          
+        </div>
+      </details>
+      <!-- <details>
+        <summary>Training &amp; certificate</summary>
+        <div class="training">
+          <a href="static/img/Jermaine%20Watts.pdf">
+            <img src="static/img/pdf.png" alt="Open Jermaine’s CCAPP Academy certificate of completion" loading="lazy">
+          </a>
+          <div>
+            <h3>CCAPP Academy</h3>
+            <p>Alcohol and Drug Studies for the Addiction Professional<br>Certificate of completion · May 2022</p>
+            <a class="storylink" href="static/img/Jermaine%20Watts.pdf">View original certificate (PDF) ↗</a>
+          </div>
+        </div>
+      </details> -->
+      <details>
+  <summary>Training &amp; certificates</summary>
+
+  <div class="training">
+    <a href="static/img/Jermaine%20Watts.pdf">
+      <img
+        src="static/img/pdf.png"
+        alt="Open Jermaine’s CCAPP Academy certificate of completion"
+        loading="lazy"
+      >
+    </a>
+    <div>
+      <h3>CCAPP Academy</h3>
+      <p>
+        Alcohol and Drug Studies for the Addiction Professional<br>
+        Certificate of completion · May 26, 2022
+      </p>
+      <a class="storylink" href="static/img/Jermaine%20Watts.pdf">
+        View original certificate (PDF) ↗
+      </a>
     </div>
-    <div class="whitebox">
-        <p>
-            Hi, my name is Jermaine and I have 9 years of continuous sobriety. I have a passion for working with addicts and alcoholics in the field of recovery. I’ve gained a working knowledge of the 12 steps as well as other programs of recovery. I also have a deep love for philosophy and personal development. It has become my purpose in life to help others achieve sobriety and establish a new way of life through spirituality and sobriety. My goal is to lead by example and show others that recovery is possible.  I myself was a deeply troubled person so I truly understand the struggles of dealing with drug addiction, family dysfunction and mental illness.
-        </p>
-        <p>
-            Having overcome tremendous difficulties in my own life, it's become my life purpose to help others overcome their difficulties, find their own purpose, and live a life of inner freedom, peace and prosperity.
-        </p>
-        <p>
-            I’ve spent many years working with adult addicts and Alcoholics in residential treatment centers as well as IOP's. I've made the transition to working with teens and families. It's been a very rewarding and fulfilling process. Helping the people realize their infinite potential for unlimited growth is something money can’t buy, you can’t simply read about, it's something that you can only experience through selfless dedication to recovery and a deep belief that every human has infinite potential for good.  
-        </p>    
-        <p>
-            I'm also a certified drug and alcohol counselor. I specialize in overcoming addiction and alcoholism. I also believe in holistic healing as well as physical fitness, mind body and spirit. It's been my pleasure to help others find a deeper understanding of who they truly are. My mission is to offer support and lead by example, offering a new way of life for those who may have lost their way. I’m merely a guide to help people reconnect with themselves, heal those inner wounds and find a new way to live free from alcoholism, addiction and self-harming behaviors. 
-        </p>
+  </div>
+
+  <div class="training">
+    <a href="static/img/newcert.JPEG">
+      <img
+        src="static/img/newcert.JPEG"
+        alt="View full-size photo of Jermaine’s certificates, with CCAPP Academy above and Cri-Help below"
+        loading="lazy"
+      >
+    </a>
+    <div>
+      <h3>Cri-Help, Incorporated</h3>
+      <p>
+        Outpatient Drug Program at the George T. Pfleger Center<br>
+        North Hollywood, California<br>
+        Certificate of completion · June 4, 2014
+      </p>
+      <a class="storylink" href="static/img/newcert.JPEG">
+        View photo of both certificates ↗
+      </a>
     </div>
-    <div class="pdf">
-        <img class="pic" src="static/img/pdf.png" alt="pdf">
-    </div>
-    <div class="footer">
-        <a target="_blank" href="https://maxjann.com">
-        <img class="picverysmall" src="static/img/biz.png" alt="mj">
-        Jann Software
-        </a>
-        
-    </div>
+  </div>
+</details>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap contactgrid">
+        <div>
+          <p class="kicker"><i></i>Get in touch</p>
+          <h2>Let’s talk.</h2>
+          <p>If you’re looking for a sober companion for yourself or someone you love, you can email me directly.</p>
+        </div>
+        <div class="contactlinks">
+          <a href="mailto:mrjermainewatts.jw@gmail.com">
+            <small>Email me</small>
+            mrjermainewatts.jw@gmail.com <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <b>Jermaine Watts</b>
+    <a href="https://maxjann.com/web">
+      <img src="static/img/mj2.png" width="25" height="25" alt=""> Jann Software
+    </a>
+  </footer>
 </body>
 </html>
